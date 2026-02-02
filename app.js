@@ -29,6 +29,10 @@ app.get("/", async (req, res) => {
 });
 
 // サーバ起動
-app.listen(30004, () => {
-  console.log("サーバが起動しました！");
+const PORT = process.env.PORT || 30004;
+
+app.listen(PORT, () => {
+  console.log(`Server running on port ${PORT}`);
 });
+
+
